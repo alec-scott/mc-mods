@@ -1,0 +1,9 @@
+name = "Sophisticated Backpacks (GitHub)"
+filename = "sophisticatedbackpacks-3.26.23+mc26.1.2-fabric.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://github.com/alec-scott/SophisticatedBackpacks/releases/download/v3.26.23-mc26.1.2-fabric.1/sophisticatedbackpacks-3.26.23%2Bmc26.1.2-fabric.1.jar"
+hash-format = "sha256"
+hash = "37d654b5c1e516896e488483766080e9f358693cd083d2a9f68dbcc3ea394bf9"

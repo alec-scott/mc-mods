@@ -181,6 +181,11 @@ hash = "8379d2afda3825ff07ebd92c7c670bef58fa8e827966ba08bf4ee9700c66c9ce"
 metafile = true
 
 [[files]]
+file = "mods/create-ultimate-factory.pw.toml"
+hash = "3a329ae86e745bc9bf88c55fa70bc2bc8c6fa0e8cc69e7b72336535db5235b7b"
+metafile = true
+
+[[files]]
 file = "mods/createaddition-github.pw.toml"
 hash = "ad6987bd4f1b30f22726e183e7b7bdf63983a6c48e00a5bfef3a46101a9bdf19"
 metafile = true
@@ -238,6 +243,11 @@ metafile = true
 [[files]]
 file = "mods/exotic-birds-fabric-github.pw.toml"
 hash = "c257845ffe84cfcfe8f8a7cf5bb71d3ffb554973ae694f4ba6eb4659a4e7c6c0"
+metafile = true
+
+[[files]]
+file = "mods/extrautilitiesreborn-github.pw.toml"
+hash = "b8b4dc7011f605a55ea8b3a0bbd17200a2c5a50a3c8697af5be5b8b80291f4b7"
 metafile = true
 
 [[files]]
@@ -468,6 +478,21 @@ metafile = true
 [[files]]
 file = "mods/sodium--mc26.1.2-0.9.1-fabric.pw.toml"
 hash = "e43d464643479bddc26c815d797bf403ef66300bd86eae3e35eabff11987b077"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpacks-github.pw.toml"
+hash = "b62caecf84dbb66f36c275913ce82abf3ea03ecf786530449e87ab32a7c508ff"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpackscreateintegration-github.pw.toml"
+hash = "f681b3ad9fb3e92fd41cda262ba6d0004721e21ee5054bfe30a35702f3229bef"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-github.pw.toml"
+hash = "cfc2263328b86168cf5038de4a4cdc5d8dc375cbc45dfcf03c3322168d30ac53"
 metafile = true
 
 [[files]]

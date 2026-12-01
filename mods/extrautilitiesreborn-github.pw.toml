@@ -1,0 +1,9 @@
+name = "Extra Utilities Reborn (GitHub)"
+filename = "extrautilitiesreborn-1.0.3+mc26.1.2-fabric.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://github.com/alec-scott/extrautilitiesreborn/releases/download/v1.0.3-mc26.1.2-fabric.1/extrautilitiesreborn-1.0.3%2Bmc26.1.2-fabric.1.jar"
+hash-format = "sha256"
+hash = "bc68f246da603b903049a47f5ef8d50ffe7d0f28423bce27c29b303a3c2f2243"

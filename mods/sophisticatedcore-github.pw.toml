@@ -1,0 +1,9 @@
+name = "Sophisticated Core (GitHub)"
+filename = "sophisticatedcore-1.5.44+mc26.1.2-fabric.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://github.com/alec-scott/SophisticatedCore/releases/download/v1.5.44-mc26.1.2-fabric.1/sophisticatedcore-1.5.44%2Bmc26.1.2-fabric.1.jar"
+hash-format = "sha256"
+hash = "82742891b1d97af2e88be15062530bfb40a7cb2c89329ba681ead803200072e9"

@@ -1,0 +1,13 @@
+name = "Create: Ultimate Factory"
+filename = "create_ultimate_factory-2.2.4-fabric-26.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N9QToVpw/versions/36lSb7jh/create_ultimate_factory-2.2.4-fabric-26.1.2.jar"
+hash-format = "sha512"
+hash = "e94af9550e6598b45b2dc1c5f3559dbd7a89f5be12db6229fa69fabd249a5d10b4e4fe2f68338278c117adf0fcd3065c301739cfb904bc94aa78e79d408d791b"
+
+[update]
+[update.modrinth]
+mod-id = "N9QToVpw"
+version = "36lSb7jh"

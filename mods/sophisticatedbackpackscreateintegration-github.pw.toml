@@ -1,0 +1,9 @@
+name = "Sophisticated Backpacks Create Integration (GitHub)"
+filename = "sophisticatedbackpackscreateintegration-0.1.9+mc26.1.2-fabric.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://github.com/alec-scott/SophisticatedBackpacksCreateIntegration/releases/download/v0.1.9-mc26.1.2-fabric.1/sophisticatedbackpackscreateintegration-0.1.9%2Bmc26.1.2-fabric.1.jar"
+hash-format = "sha256"
+hash = "6aa982bb466b17a91691347c048df9091726e5b75bd6f3a1725cfc092e677a1e"
