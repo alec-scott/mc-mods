@@ -1,0 +1,9 @@
+name = "Create: Power Loader (GitHub)"
+filename = "create_power_loader-2.0.5+mc26.1.2-fabric.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://github.com/alec-scott/create_power_loader/releases/download/v2.0.5-mc26.1.2-fabric.1/create_power_loader-2.0.5%2Bmc26.1.2-fabric.1.jar"
+hash-format = "sha256"
+hash = "79a5198f1d0b3ac877fdc3df16c8c9839bc78fb2cf29c91e717ff77d144a58a7"

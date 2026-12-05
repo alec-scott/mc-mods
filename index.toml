@@ -176,6 +176,11 @@ hash = "6026920785a3616214cb488e7bc31f2543160f11e8cd547b27d09453fd01612c"
 metafile = true
 
 [[files]]
+file = "mods/create-power-loader-github.pw.toml"
+hash = "8be61c867d05f813c36e04311304609351b99ace817da1f20eeee4c67d7c2b5a"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-github.pw.toml"
 hash = "8379d2afda3825ff07ebd92c7c670bef58fa8e827966ba08bf4ee9700c66c9ce"
 metafile = true
