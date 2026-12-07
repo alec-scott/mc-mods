@@ -456,6 +456,11 @@ hash = "cfe2062fde56136c8a524c4064daeb2ae4e1069075df9f0c4f6e7f8e0a8986d4"
 metafile = true
 
 [[files]]
+file = "mods/sails-and-airships.pw.toml"
+hash = "60f5e2883d879e2126ffb00df0f1e61086dbcc7199ebfccc288f1a2b03e951c7"
+metafile = true
+
+[[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "80449d5aca8411de1cd373e9117fb4ff3962e902d023d651b134851883a05f6e"
 metafile = true
