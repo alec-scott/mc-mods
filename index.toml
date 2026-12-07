@@ -162,12 +162,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-fly-github.pw.toml"
-hash = "c1ea80f31f5d7da6f38654051ac23745ff599506364c6c5a9527861badf66ce7"
-metafile = true
-
-[[files]]
-file = "mods/create-fly.pw.toml"
-hash = "2c53f7bdb9befb8c990f47a92c32c42a12ca36740c0fd960cbc6b4a57527e11d"
+hash = "d7e80b283077ae49eef9e3ca747afb6944c4f4e374e9bc21143014f47ce01a0b"
 metafile = true
 
 [[files]]
@@ -456,8 +451,8 @@ hash = "3b0af6d02d04e0f8e83434499c2822c055bcee48b260d6c8c2cd27e2bbe24050"
 metafile = true
 
 [[files]]
-file = "mods/sails-and-airships.pw.toml"
-hash = "60f5e2883d879e2126ffb00df0f1e61086dbcc7199ebfccc288f1a2b03e951c7"
+file = "mods/sails-airships-hotfix-github.pw.toml"
+hash = "cfe2062fde56136c8a524c4064daeb2ae4e1069075df9f0c4f6e7f8e0a8986d4"
 metafile = true
 
 [[files]]
