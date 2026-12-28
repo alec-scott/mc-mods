@@ -1,8 +1,0 @@
-name = "jegn (GitHub)"
-filename = "jegn-1.7.2+mc26.1.2.yftm.38.jar"
-side = "both"
-
-[download]
-url = "https://github.com/alec-scott/just-enough-guns-zoomify-patch/releases/download/v1.7.2-yftm.38/jegn-1.7.2%2Bmc26.1.2.yftm.38.jar"
-hash-format = "sha256"
-hash = "0385f8b6c16240149fd60b154b0f70535d27f40e69788cd8a15c7c89495e708c"
