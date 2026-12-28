@@ -341,6 +341,11 @@ hash = "4a0e1f044fb98e593da01ca7bc61d488cbeefefd270a933e849f8b425df723cc"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-guns-zoomify-patch-github.pw.toml"
+hash = "fd6315becb7b97afa534aa88cd8d82b920a387a07dfc078c131582d5a489b619"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "6a34c0b44a9f0a4ebbb04ae8af6cf86c2fce28353935226852d439c14e635f33"
 metafile = true
