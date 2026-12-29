@@ -342,7 +342,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-guns-zoomify-patch-github.pw.toml"
-hash = "fd6315becb7b97afa534aa88cd8d82b920a387a07dfc078c131582d5a489b619"
+hash = "d73c537bf4edd78f410b034f6f5b3e448e17ba17513549fae1dc999cb5eeb041"
 metafile = true
 
 [[files]]
