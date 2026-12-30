@@ -1,0 +1,8 @@
+name = "Kyrion Performance"
+filename = "Kyrion-Performance-2.1.0-shared.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/alec-scott/mc-mods/b23efac46c6c010e69b8cb6e328e4ead4b49d81b/prism/performance/Kyrion-Performance-2.1.0-shared.jar"
+hash-format = "sha256"
+hash = "11e78a75977376fe34afc42fbfc38a8b71f6510481acc66dec9f950cd9cae0f4"

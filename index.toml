@@ -76,6 +76,11 @@ hash = "40af534010e45b8161eee489c5e4e714f46d901aea61101eff69ef11ffe139ca"
 metafile = true
 
 [[files]]
+file = "mods/canopy-base.pw.toml"
+hash = "47142df9c20f28c9c5568f50694b6b3cecfea90d6b4b73ac2a778a0b97be92fd"
+metafile = true
+
+[[files]]
 file = "mods/carpet.pw.toml"
 hash = "64eef7c7de24e53d0d032e1ee1c20ef59d23a4087098ecc00d62e82c953c1e55"
 metafile = true
@@ -343,6 +348,16 @@ metafile = true
 [[files]]
 file = "mods/just-enough-guns-zoomify-patch-github.pw.toml"
 hash = "d73c537bf4edd78f410b034f6f5b3e448e17ba17513549fae1dc999cb5eeb041"
+metafile = true
+
+[[files]]
+file = "mods/kyrion-flight.pw.toml"
+hash = "0bbe2552741b85ba364f7efd7681935212909235031f2cbcd870f35f909f79f7"
+metafile = true
+
+[[files]]
+file = "mods/kyrion-performance.pw.toml"
+hash = "4973ec4ac3f8a7f0e1e93665feeb5ac2320e9ebf97b4e5f141f13ed431f316c6"
 metafile = true
 
 [[files]]

@@ -1,0 +1,8 @@
+name = "Kyrion Flight"
+filename = "Kyrion-Flight-2.3.0-order.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/alec-scott/mc-mods/b23efac46c6c010e69b8cb6e328e4ead4b49d81b/prism/performance/Kyrion-Flight-2.3.0-order.jar"
+hash-format = "sha256"
+hash = "34666fad90547583f325ad67b21a72ebc3a0821aeb2be8531767f9a269162cb6"
