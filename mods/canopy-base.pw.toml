@@ -1,0 +1,8 @@
+name = "Canopy Base"
+filename = "Canopy-Base-1.0.0-shared.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/alec-scott/mc-mods/b23efac46c6c010e69b8cb6e328e4ead4b49d81b/prism/performance/Canopy-Base-1.0.0-shared.jar"
+hash-format = "sha256"
+hash = "0dc62194f64eb6f4b3ae212c1f7c0d537e01eb05526175b85973deca96b8d2e1"

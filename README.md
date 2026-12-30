@@ -14,6 +14,12 @@ That's it. When the pack changes, the next launch picks it up automatically.
 
 You can add your own client-only extras (minimaps, shaders, etc.) in Prism under **Edit → Mods**. They won't be removed by updates.
 
+## Client rendering mods
+
+The pack installs Canopy Base, Kyrion Performance and Kyrion Flight automatically. If you installed any of these by hand, move your manual copies out of the mods folder before updating to avoid duplicate mod IDs. Keep a backup if you use a custom build.
+
+To keep ship mesh shadows with Iris, add `-Dkyview.keepShipShadows=true` to this instance's Java arguments in Prism.
+
 ## When the Minecraft version changes
 
 Prism doesn't change the Minecraft version for you. If the server moves to a new version (it's **26.1.2** now):
