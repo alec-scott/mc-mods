@@ -1,0 +1,14 @@
+name = "Advanced Wall Climber API"
+filename = "awcapi-fabric-26.1-1.0.2.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/UtjdGsKV/versions/cFrmBnNd/awcapi-fabric-26.1-1.0.2.jar"
+hash-format = "sha512"
+hash = "6ae851f9966692356f34ddc0f764809c914e11cb2b455d22d36189ccbffb9f3ad4b8a831b3089d36f704e183ae05bd750a3b989d3f08a7eb7f81238d4ec132cc"
+
+[update]
+[update.modrinth]
+mod-id = "UtjdGsKV"
+version = "cFrmBnNd"

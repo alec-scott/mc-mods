@@ -1,0 +1,14 @@
+name = "Mutants and Zombies"
+filename = "MutantsZombies-2.1.0-Fabric-mc26.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/W0C544GP/versions/gcVpNIZ0/MutantsZombies-2.1.0-Fabric-mc26.1.jar"
+hash-format = "sha512"
+hash = "2c6dc37de7f90e3357ca5ea9f3ee68db14ab0cd298cccfd7693b0b928f417d6d102ed3c162a625db06f81cb35aaa24a68b66e0b34573d9657f0c4bda862d76bb"
+
+[update]
+[update.modrinth]
+mod-id = "W0C544GP"
+version = "gcVpNIZ0"

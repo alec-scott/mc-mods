@@ -21,6 +21,11 @@ file = "config/worldalive.json"
 hash = "d4cef35dcef5bf472218a45fd323b15c7032565fc8cba97d25ed89220ce78b3e"
 
 [[files]]
+file = "mods/advanced-wall-climber-api.pw.toml"
+hash = "b6678e01094ad17b43db48d63da225c329cc5a0557f321fd0fe0db11ab3ec2d4"
+metafile = true
+
+[[files]]
 file = "mods/ae2-fabricated-github.pw.toml"
 hash = "c34fa0b765d6971f6c3afdbccb60c4d88fffa553c840417a7f929f6c169c0e8a"
 metafile = true
@@ -401,6 +406,11 @@ hash = "5589b35ab770daa5deb3d5ee1b1279c2eafe2334ad17e140b51e68f121123047"
 metafile = true
 
 [[files]]
+file = "mods/mutants-and-zombies.pw.toml"
+hash = "f1372536875e4a537bce8aae5386ce2052ed1233b36f0cf025ec69faa234fe3e"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations-emf-compat.pw.toml"
 hash = "dbee10bed3e8614a79b7b0d6038956f9d181839e726db2081bfdccb7f3d38caa"
 metafile = true
@@ -693,6 +703,11 @@ metafile = true
 [[files]]
 file = "mods/zfastnoise.pw.toml"
 hash = "ad7ed880caa440984f0104182077f2aba4ffd859e74f4dc4a14a6c9b5c901ded"
+metafile = true
+
+[[files]]
+file = "mods/zombie-outbreak.pw.toml"
+hash = "aacc3acf755bac17463bc060464cc21b67225bab1e7fa3cec22383970b428d69"
 metafile = true
 
 [[files]]

@@ -1,0 +1,14 @@
+name = "Zombie Outbreak"
+filename = "DeadSun-1.5.0-universal.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/AMcEDBy2/versions/RmK9oaiC/DeadSun-1.5.0-universal.jar"
+hash-format = "sha512"
+hash = "a51202472a380e115c220d05936766c44048174b87710332e1daf436dfb932336f1779929ebef61bd2053e6b1e6b62b86966ae5c90799b61e82cdebba38f7cf9"
+
+[update]
+[update.modrinth]
+mod-id = "AMcEDBy2"
+version = "RmK9oaiC"
