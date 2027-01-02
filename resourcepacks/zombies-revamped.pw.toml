@@ -1,0 +1,13 @@
+name = "Zombies Revamped"
+filename = "Zombies Revamped.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/viqzBN5W/versions/yfQGkDzx/Zombies%20Revamped.zip"
+hash-format = "sha512"
+hash = "5e3f8a5481cd91b644d1d9f32de6c66504214fdc8a4194fa2e51870d92c4789204dc7aa2b908f068ac0ea5b8de3971272e3c7f669024f6b4ac437391b1b4e115"
+
+[update]
+[update.modrinth]
+mod-id = "viqzBN5W"
+version = "yfQGkDzx"
